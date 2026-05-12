@@ -25,3 +25,6 @@
 1,Rahul,9447566811,Hair Stylist
 2,Anjali,9846055122,Makeup Artist
 3,Suresh,9072112233,General Specialist
+1,Rahul,9447566811,Hair Stylist
+2,Anjali,9846055122,Makeup Artist
+3,Suresh,9072112233,General Specialist

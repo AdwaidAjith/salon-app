@@ -34,3 +34,7 @@
 2,Hair Coloring,1500,90,Global hair coloring
 3,Bridal Makeup,5000,180,Full bridal package
 4,Manicure,400,45,Nail shaping and polish
+1,Haircut & Style,500,30,Standard haircut and blow-dry
+2,Hair Coloring,1500,90,Global hair coloring
+3,Bridal Makeup,5000,180,Full bridal package
+4,Manicure,400,45,Nail shaping and polish
